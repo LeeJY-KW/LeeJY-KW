@@ -29,6 +29,19 @@ class JoonYoungLee:
         return "Decode the brain, then build something fun with it."
 ```
 
+## 🔬 Research Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Affective_Computing-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/EEG-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Eye--Movement-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Multimodal_Fusion-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Graph_Contrastive_Learning-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Domain_Adaptation-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Speech_Emotion_Recognition-1f1147?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Emotion_Recognition_in_Conversation-1f1147?style=for-the-badge&logoColor=white" />
+</p>
+
 ## 🧠 Research Highlight
 
 > **Adversarial Graph Contrastive Learning with Topology-Aware Multimodal Fusion for Cross-Domain Emotion Recognition**
@@ -37,43 +50,24 @@ class JoonYoungLee:
 > `SSNF` multimodal affinity graph &nbsp;→&nbsp; `GCL` robust representations &nbsp;→&nbsp; `DANN` subject/session-invariant features
 > <br/>📦 Code: [**MDA-GCL**](https://github.com/LeeJY-KW/MDA-GCL)
 
-## 🚀 Featured Projects
+## 🧪 Research Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🧬 <a href="https://github.com/LeeJY-KW/MDA-GCL">MDA-GCL</a></h3>
       Cross-subject / cross-session emotion recognition from <b>EEG + eye-movement</b> with graph contrastive learning and domain-adversarial training.
-      <br/><br/><img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=79C0FF" /> <img src="https://img.shields.io/badge/Research-0d1117?style=flat-square" />
+      <br/><br/><img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=79C0FF" /> <img src="https://img.shields.io/badge/EEG_%2B_EM-0d1117?style=flat-square" />
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🎙️ <a href="https://github.com/LeeJY-KW/IEMOCAP_Official_Demo">IEMOCAP Demo</a></h3>
       Inference-only 5-fold <b>IEMOCAP</b> emotion evaluation with trained checkpoints and documented notebooks.
       <br/><br/><img src="https://img.shields.io/badge/Notebook-0d1117?style=flat-square&logo=jupyter&logoColor=F37626" /> <img src="https://img.shields.io/badge/Speech_Emotion-0d1117?style=flat-square" />
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚔️ <a href="https://leejy-kw.github.io/pour-knight/">Pour Knight</a></h3>
-      Pixel cup-pouring wave-defense game. Tilt the cup, multiply marbles through gates, defeat the volcano giant. <a href="https://leejy-kw.github.io/pour-knight/"><b>▶ Play now</b></a>
-      <br/><br/><img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Game-0d1117?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⏱️ <a href="https://leejy-kw.github.io/ontime/">ontime</a></h3>
-      Server status checker + millisecond-accurate server clock for ticketing & course registration, powered by a Cloudflare Worker proxy.
-      <br/><br/><img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Cloudflare_Workers-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>💬 <a href="https://github.com/LeeJY-KW/Emma_Healthcare-ERC_STT_kobert">Emma Healthcare ERC</a></h3>
       Emotion recognition in conversation with speech-to-text and <b>KoBERT</b>.
       <br/><br/><img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=79C0FF" /> <img src="https://img.shields.io/badge/NLP-0d1117?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📺 <a href="https://github.com/LeeJY-KW/21th-imbedded-sw-contest-sofi">VOIDMIAN · webOS</a></h3>
-      21st Embedded Software Contest (webOS track) team project.
-      <br/><br/><img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/webOS-0d1117?style=flat-square&logo=lg&logoColor=A50034" />
     </td>
   </tr>
 </table>
@@ -94,6 +88,25 @@ class JoonYoungLee:
 </div>
 
 <br/>
+
+## 🎮 Side Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>⚔️ <a href="https://leejy-kw.github.io/pour-knight/">Pour Knight</a></b><br/>
+      <sub>Pixel cup-pouring wave-defense browser game. <a href="https://leejy-kw.github.io/pour-knight/">▶ Play</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>⏱️ <a href="https://leejy-kw.github.io/ontime/">ontime</a></b><br/>
+      <sub>Server status checker + millisecond server clock (Cloudflare Worker proxy).</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>📺 <a href="https://github.com/LeeJY-KW/21th-imbedded-sw-contest-sofi">VOIDMIAN · webOS</a></b><br/>
+      <sub>21st Embedded Software Contest, webOS track.</sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/LeeJY-KW/LeeJY-KW/output/github-snake-dark.svg" alt="contribution snake" width="100%" />
